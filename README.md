@@ -1,13 +1,13 @@
 ##### 👋 Hi, I’m Peter Ehmann @peter-ehmann
 
-- 👀  My profressional work incorporates data science for precision medicine and biomedical research
+- 👀  My profressional work involves statistical programming for real-world evidence studies
 - 🌱  I am primarily a R programmer, but also have experience coding in Python
 - 🧠  My personal coding projects are practical to my daily life or for learning something new
-- 🏢  Regeneron Pharmaceuticals (since 2020)
+- 🏢  Merck & Co., Inc. - Biostatistics and Research Decision Sciences
 - 🍎  Rutgers University (2020, Data Science MS)
 - 🍎  Rutgers University (2018, Applied Physiology MS)
 - 🍏  University of Colorado (2015, Integrative Physiology BA)
-- 🌟  My hobbies include hiking 🥾, biking 🚴, snowboarding 🏂, golf 🏌️, and music 🎸
+- 🌟  My hobbies include hiking, biking, skiing & snowboarding, golf, and music
 - 🐶  I have five pets: Unis 🐕, Ultra 🦮, Callie 🐈, Willow 🐈‍⬛, and Tiger 🦎
 
 #### Project Tracking
