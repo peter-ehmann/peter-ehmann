@@ -1,14 +1,24 @@
 ##### 👋 Hi, I’m Peter Ehmann @peter-ehmann
 
-- 👀  My profressional work involves statistical programming for real-world evidence studies
-- 🌱  I am primarily a R programmer, but also have experience coding in Python
-- 🧠  My personal coding projects are practical to my daily life or for learning something new
-- 🏢  Merck & Co., Inc. - Biostatistics and Research Decision Sciences
-- 🍎  Rutgers University (2020, Data Science MS)
-- 🍎  Rutgers University (2018, Applied Physiology MS)
-- 🍏  University of Colorado (2015, Integrative Physiology BA)
-- 🌟  My hobbies include hiking, biking, skiing & snowboarding, golf, and music
-- 🐶  I have five pets: Unis 🐕, Ultra 🦮, Callie 🐈, Willow 🐈‍⬛, and Tiger 🦎
+- 🧠  Coding projects here are practical to my daily life or just for fun to learn something new
+- 👀  In my professional work, I write code to analyze data from clinical trials and real-world databases
+- 🏢  Merck & Co., Inc. - [Biostatistics and Research Decision Sciences](https://jobs.merck.com/bards) (2026-present)
+- 🏢  Regeneron Pharmaceuticals - Precision Medicine (2020-2026)
+- 🍎  Rutgers University (2020 - Statistics & Data Science MS, 2018 - Applied Physiology MS)
+- 🍏  University of Colorado (2015 - Integrative Physiology BA)
+
+#### Tech Stack
+
+- Computer: Mac Mini M5 Pro (64GB RAM)
+- IDEs: Positron, R Studio
+- Languages: R, Python
+- R Packages: gt, quarto, renv, targets, tidyverse
+- LLMs: Inkling 2 Small (Thinking Machines Lab), Qwen4 35B-A3B (Alibaba)
+- LLM Tools: Ollama, Unsloth, Claude Code, GitHub Copilot
+
+#### AI Disclosure
+
+Some of the code in my repositories is written by a LLM. All AI-assisted content was reviewed, verified, and edited by myself. I take full responsibility for the accuracy and integrity of the final work.
 
 #### Project Tracking
 
