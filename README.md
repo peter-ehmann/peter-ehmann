@@ -9,12 +9,12 @@
 
 #### Tech Stack
 
-- Computer: Mac Mini M5 Pro (64GB RAM)
-- IDEs: Positron, R Studio
-- Languages: R, Python
-- R Packages: gt, quarto, renv, targets, tidyverse
-- LLMs: Inkling 2 Small (Thinking Machines Lab), Qwen4 35B-A3B (Alibaba)
-- LLM Tools: Ollama, Unsloth, Claude Code, GitHub Copilot
+- **Computer:** Mac Mini M5 Pro (64GB RAM)
+- **IDEs:** Positron, R Studio
+- **Languages:** R, Python
+- **R Packages:** gt, quarto, renv, targets, tidyverse
+- **LLMs:** Inkling 2 Mini (Thinking Machines Lab), Qwen4 35B-A3B (Alibaba)
+- **LLM Tools:** Ollama, Unsloth, Claude Code, GitHub Copilot
 
 #### AI Disclosure
 
