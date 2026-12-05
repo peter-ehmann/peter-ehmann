@@ -10,11 +10,11 @@
 #### Tech Stack
 
 - **Computer:** Mac Mini M5 Pro (64GB RAM)
-- **IDEs:** Positron, R Studio
+- **IDEs:** [Positron](https://positron.posit.co/), R Studio
 - **Languages:** R, Python
-- **R Packages:** gt, quarto, renv, targets, tidyverse
-- **LLMs:** Inkling 2 Mini (Thinking Machines Lab), Qwen4 35B-A3B (Alibaba)
-- **LLM Tools:** Ollama, Unsloth, Claude Code, GitHub Copilot
+- **R Packages:** [gt](https://gt.rstudio.com/), [quarto](https://quarto.org/), [renv](https://rstudio.github.io/renv/articles/renv.html), [targets](https://books.ropensci.org/targets/), [tidyverse](https://tidyverse.org/)
+- **LLMs:** [Inkling 2 Mini](https://ollama.com/library/inkling-2-mini) (Thinking Machines Lab), [Qwen4 35B-A3B](https://ollama.com/library/qwen4:35b-a3b) (Alibaba)
+- **LLM Tools:** Ollama, Claude Code, GitHub Copilot
 
 #### AI Disclosure Statement
 
