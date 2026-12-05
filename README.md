@@ -1,6 +1,6 @@
 ##### 👋 Hi, I’m Peter Ehmann @peter-ehmann
 
-- 🧠  Coding projects here are practical to my daily life or just for fun to learn something new
+- 🧠  My code repositories are practical to my daily life or just for fun to learn something new
 - 👀  In my professional work, I write code to analyze data from clinical trials and real-world databases
 - 🏢  Merck & Co., Inc. - [Biostatistics and Research Decision Sciences](https://jobs.merck.com/bards) (2026-present)
 - 🏢  Regeneron Pharmaceuticals - Precision Medicine (2020-2026)
@@ -16,9 +16,9 @@
 - **LLMs:** Inkling 2 Mini (Thinking Machines Lab), Qwen4 35B-A3B (Alibaba)
 - **LLM Tools:** Ollama, Unsloth, Claude Code, GitHub Copilot
 
-#### AI Disclosure
+#### AI Disclosure Statement
 
-Some of the code in my repositories is written by a LLM. All AI-assisted content was reviewed, verified, and edited by myself. I take full responsibility for the accuracy and integrity of the final work.
+A lot of the code in my repositories are written by various LLMs. I have limited free time to code outside of work and family responsibilities, and LLMs make me much more efficient. All AI-assisted content is reviewed, verified, and edited by myself. I take full responsibility for the accuracy and integrity of the final work. I maintain control over the general workflow of projects by using targets and renv R packages. I strive for my code to be concise, modular, documented, and reproducible.
 
 #### Project Tracking
 
