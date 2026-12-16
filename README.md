@@ -1,4 +1,4 @@
-#### 👋 Hi, I’m Peter Ehmann @peter-ehmann
+#### 👋 Hi, I’m [Peter Ehmann](https://peter-ehmann.github.io/)
 
 - 🧠  My code repositories are practical to my daily life or just for fun to learn something new
 - 👀  In my professional work, I write code to analyze data from clinical trials and real-world databases
@@ -22,10 +22,9 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 
 #### Project Tracking (updated 15 Dec 2026)
 
-##### Personal
-
 | Repository                                 | Site                      | Status        |
-|--------------------------------------------|---------------------------|---------------|
+| :----------------------------------------- | :------------------------ | :-----------: |
+| **Personal** | | |
 | Flatiron Interview Test                    | flatiron                  | Not Started   |
 | Grateful Dead Show Stats                   | grateful-dead             | Not Started   |
 | Merck Summer Project                       | merck                     | Not Started   |
@@ -34,41 +33,27 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 | Random Password Generator                  | password-generator        | Not Started   |
 | Pizza Dough Recipe                         | pizza                     | Not Started   |
 | [Western States 100 Lottery][repo-ws]      | [western-states][site-ws] | In Progress   |
-
-[repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
-[site-ws]: https://peter-ehmann.github.io/western-states/
-
-##### Research
-
-| Repository                                 | Site                      | Status        |
-|--------------------------------------------|---------------------------|---------------|
+| **Research** | | |
 | [Blood Pressure Associations][repo-bp]     | blood-pressure            | On Hold       |
 | Linear Mixed Models for ERPs               | erp-lmm                   | Not Started   |
 | Residualized Difference Score for ERPs     | erp-residual              | Not Started   |
-| [Renal Physiology Experiment][repo:rp]     | kidney-function           | On Hold       |
-
-[repo-bp]: https://github.com/peter-ehmann/blood-pressure
-[repo-rp]: https://github.com/peter-ehmann/renal-analysis_systems-physiology-S2019
-
-##### Rutgers
-
-| Repository                                 | Site                      | Status        |
-|--------------------------------------------|---------------------------|---------------|
+| [Renal Physiology Experiment][repo-rp]     | kidney-function           | On Hold       |
+| **Rutgers** | | |
 | [Cardiotocography][repo-ct]                | n/a                       | Archived      |
 | [Data Wrangling Project][repo-dw]          | n/a                       | Archived      |
 | [NY Times Sentiment Analysis][repo-ny]     | n/a                       | Archived      |
-| [Ridge Regression CV Homework][repo:cv]    | cross-validation          | On Hold       |
-
-[repo-ct]: https://github.com/peter-ehmann/cardiotocography
-[repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
-[repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis
-[repo-cv]: https://github.com/peter-ehmann/crossValidation-ridgeRegression
-
-##### Trackers
-
-| Repository                                 | Site                      | Status        |
-|--------------------------------------------|---------------------------|---------------|
+| [Ridge Regression CV Homework][repo-cv]    | cross-validation          | On Hold       |
+| **Trackers** | | |
 | Energy Expenditure                         | energy                    | Not Started   |
 | Family Finances                            | finances                  | Not Started   |
 | Automobile Gas                             | gas                       | Not Started   |
 | Tax History                                | tax                       | Not Started   |
+
+[repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
+[site-ws]: https://peter-ehmann.github.io/western-states/
+[repo-bp]: https://github.com/peter-ehmann/blood-pressure
+[repo-rp]: https://github.com/peter-ehmann/renal-analysis_systems-physiology-S2019
+[repo-ct]: https://github.com/peter-ehmann/cardiotocography
+[repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
+[repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis
+[repo-cv]: https://github.com/peter-ehmann/crossValidation-ridgeRegression
