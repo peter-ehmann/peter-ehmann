@@ -23,7 +23,7 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 #### Project Tracking (updated 15 Dec 2026)
 
 | Repository                                 | Site                      | Status        |
-| :----------------------------------------- | :------------------------ | :-----------: |
+| :----------------------------------------- | :-----------------------: | :-----------: |
 | **Personal** | | |
 | Flatiron Interview Test                    | flatiron                  | Not Started   |
 | Grateful Dead Show Stats                   | grateful-dead             | Not Started   |
