@@ -33,21 +33,21 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 | Random Password Generator                  | password-generator        | Not Started   |
 | Pizza Dough Recipe                         | pizza                     | Not Started   |
 | [Western States 100 Lottery][repo-ws]      | [western-states][site-ws] | In Progress   |
-| **Research** | | |
-| [Blood Pressure Associations][repo-bp]     | blood-pressure            | On Hold       |
-| Linear Mixed Models for ERPs               | erp-lmm                   | Not Started   |
-| Residualized Difference Score for ERPs     | erp-residual              | Not Started   |
-| [Renal Physiology Experiment][repo-rp]     | kidney-function           | On Hold       |
-| **Rutgers** | | |
-| [Cardiotocography][repo-ct]                | n/a                       | Archived      |
-| [Data Wrangling Project][repo-dw]          | n/a                       | Archived      |
-| [NY Times Sentiment Analysis][repo-ny]     | n/a                       | Archived      |
-| [Ridge Regression CV Homework][repo-cv]    | cross-validation          | On Hold       |
 | **Trackers** | | |
 | Energy Expenditure                         | energy                    | Not Started   |
 | Family Finances                            | finances                  | Not Started   |
 | Automobile Gas                             | gas                       | Not Started   |
 | Tax History                                | tax                       | Not Started   |
+| **Research** | | |
+| [Blood Pressure Associations][repo-bp]     | blood-pressure            | On Hold       |
+| Linear Mixed Models for ERPs               | erp-lmm                   | Not Started   |
+| Residualized Difference Score for ERPs     | erp-residual              | Not Started   |
+| [Renal Physiology Experiment][repo-rp]     | kidney-function           | On Hold       |
+| **Graduate School** | | |
+| [Cardiotocography][repo-ct]                | n/a                       | Archived      |
+| [Data Wrangling Project][repo-dw]          | n/a                       | Archived      |
+| [NY Times Sentiment Analysis][repo-ny]     | n/a                       | Archived      |
+| [Ridge Regression CV Homework][repo-cv]    | rademacher                | In Progress   |
 
 [repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
 [site-ws]: https://peter-ehmann.github.io/western-states/
