@@ -56,4 +56,4 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 [repo-ct]: https://github.com/peter-ehmann/cardiotocography
 [repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
 [repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis
-[repo-cv]: https://github.com/peter-ehmann/crossValidation-ridgeRegression
+[repo-cv]: https://github.com/peter-ehmann/rademacher
