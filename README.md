@@ -47,7 +47,7 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 | [Cardiotocography][repo-ct]                | n/a                       | Archived      |
 | [Data Wrangling Project][repo-dw]          | n/a                       | Archived      |
 | [NY Times Sentiment Analysis][repo-ny]     | n/a                       | Archived      |
-| [Ridge Regression CV Homework][repo-cv]    | rademacher                | In Progress   |
+| [Ridge Regression Homework][repo-cv]       | [rademacher][site-cv]     | In Progress   |
 
 [repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
 [site-ws]: https://peter-ehmann.github.io/western-states/
@@ -57,3 +57,4 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 [repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
 [repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis
 [repo-cv]: https://github.com/peter-ehmann/rademacher
+[site-cv]: https://peter-ehmann.github.io/rademacher/
