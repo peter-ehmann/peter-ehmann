@@ -20,7 +20,9 @@
 
 Some of the code in my repositories is written by LLMs. I have limited free time to code outside of work and family responsibilities, and LLMs make me much more efficient. All AI-assisted content is reviewed, verified, and edited by myself. I take full responsibility for the accuracy and integrity of the final work. I maintain control over the general workflow of projects by using targets and renv R packages. I strive for my code to be concise, modular, documented, and reproducible.
 
-#### Project Tracking (updated 15 Dec 2026)
+#### Project Tracking (updated 18 Dec 2026)
+
+I have a large backlog of projects to work on while simultaneously developing my personal website.
 
 | Repository                                 | Site                      | Status        |
 | :----------------------------------------- | :-----------------------: | :-----------: |
@@ -39,7 +41,7 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 | Automobile Gas                             | gas                       | Not Started   |
 | Tax History                                | tax                       | Not Started   |
 | **Research** | | |
-| [Blood Pressure Associations][repo-bp]     | blood-pressure            | On Hold       |
+| [Blood Pressure Associations][repo-bp]     | [blood-pressure][site-bp] | In Progress   |
 | Linear Mixed Models for ERPs               | erp-lmm                   | Not Started   |
 | Residualized Difference Score for ERPs     | erp-residual              | Not Started   |
 | [Renal Physiology Experiment][repo-rp]     | kidney-function           | On Hold       |
@@ -52,6 +54,7 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 [repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
 [site-ws]: https://peter-ehmann.github.io/western-states/
 [repo-bp]: https://github.com/peter-ehmann/blood-pressure
+[site-bp]: https://peter-ehmann.github.io/blood-pressure/
 [repo-rp]: https://github.com/peter-ehmann/renal-analysis_systems-physiology-S2019
 [repo-ct]: https://github.com/peter-ehmann/cardiotocography
 [repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
