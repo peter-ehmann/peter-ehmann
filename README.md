@@ -24,40 +24,41 @@ Some of the code in my repositories is written by LLMs. I have limited free time
 
 I have a large backlog of projects to work on while simultaneously developing my personal website.
 
-| Repository                                 | Site                      | Status        |
-| :----------------------------------------- | :-----------------------: | :-----------: |
+| Repository                                 | Site                       | Status        |
+| :----------------------------------------- | :------------------------: | :-----------: |
 | **Personal** | | |
-| Flatiron Interview Test                    | flatiron                  | Not Started   |
-| Grateful Dead Show Stats                   | grateful-dead             | Not Started   |
-| Merck Summer Project                       | merck                     | Not Started   |
-| NFL Spread Data                            | nfl-data                  | Not Started   |
-| NFL Spread Analysis                        | nfl-lines                 | Not Started   |
-| Random Password Generator                  | password-generator        | Not Started   |
-| Pizza Dough Recipe                         | pizza                     | Not Started   |
-| [Western States 100 Lottery][repo-ws]      | [western-states][site-ws] | In Progress   |
+| Flatiron Interview Test                    | flatiron                   | Not Started   |
+| Grateful Dead Show Stats                   | grateful-dead              | Not Started   |
+| Merck Summer Project                       | merck                      | Not Started   |
+| NFL Spread Data                            | nfl-data                   | Not Started   |
+| NFL Spread Analysis                        | nfl-lines                  | Not Started   |
+| Random Password Generator                  | password-generator         | Not Started   |
+| Pizza Dough Recipe                         | pizza                      | Not Started   |
+| [Western States 100 Lottery][repo-ws]      | [western-states][site-ws]  | In Progress   |
 | **Trackers** | | |
-| Energy Expenditure                         | energy                    | Not Started   |
-| Family Finances                            | finances                  | Not Started   |
-| Automobile Gas                             | gas                       | Not Started   |
-| Tax History                                | tax                       | Not Started   |
+| Energy Expenditure                         | energy                     | Not Started   |
+| Family Finances                            | finances                   | Not Started   |
+| Automobile Gas                             | gas                        | Not Started   |
+| Tax History                                | tax                        | Not Started   |
 | **Research** | | |
-| [Blood Pressure Associations][repo-bp]     | [blood-pressure][site-bp] | In Progress   |
-| Linear Mixed Models for ERPs               | erp-lmm                   | Not Started   |
-| Residualized Difference Score for ERPs     | erp-residual              | Not Started   |
-| [Renal Physiology Experiment][repo-rp]     | kidney-function           | On Hold       |
+| [Blood Pressure Associations][repo-bp]     | [blood-pressure][site-bp]  | In Progress   |
+| Linear Mixed Models for ERPs               | erp-lmm                    | Not Started   |
+| Residualized Difference Score for ERPs     | erp-residual               | Not Started   |
+| [Renal Physiology Experiment][repo-rp]     | [kidney-function][site-rp] | On Hold       |
 | **Graduate School** | | |
-| [Cardiotocography][repo-ct]                | n/a                       | Archived      |
-| [Data Wrangling Project][repo-dw]          | n/a                       | Archived      |
-| [NY Times Sentiment Analysis][repo-ny]     | n/a                       | Archived      |
-| [Ridge Regression Homework][repo-cv]       | [rademacher][site-cv]     | In Progress   |
+| [Cardiotocography][repo-ct]                | n/a                        | Archived      |
+| [Data Wrangling Project][repo-dw]          | n/a                        | Archived      |
+| [NY Times Sentiment Analysis][repo-ny]     | n/a                        | Archived      |
+| [Ridge Regression Homework][repo-cv]       | [rademacher][site-cv]      | In Progress   |
 
-[repo-ws]: https://github.com/peter-ehmann/western-states/tree/main
+[repo-ws]: https://github.com/peter-ehmann/western-states/
 [site-ws]: https://peter-ehmann.github.io/western-states/
-[repo-bp]: https://github.com/peter-ehmann/blood-pressure
+[repo-bp]: https://github.com/peter-ehmann/blood-pressure/
 [site-bp]: https://peter-ehmann.github.io/blood-pressure/
-[repo-rp]: https://github.com/peter-ehmann/renal-analysis_systems-physiology-S2019
-[repo-ct]: https://github.com/peter-ehmann/cardiotocography
-[repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019
-[repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis
-[repo-cv]: https://github.com/peter-ehmann/rademacher
+[repo-rp]: https://github.com/peter-ehmann/kidney-function/
+[site-rp]: https://peter-ehmann.github.io/kidney-function/
+[repo-ct]: https://github.com/peter-ehmann/cardiotocography/
+[repo-dw]: https://github.com/peter-ehmann/data-wrangling-S2019/
+[repo-ny]: https://github.com/peter-ehmann/nyTimes-textAnalysis/
+[repo-cv]: https://github.com/peter-ehmann/rademacher/
 [site-cv]: https://peter-ehmann.github.io/rademacher/
